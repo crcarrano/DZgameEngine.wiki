@@ -16,3 +16,4 @@ Main development is done under Linux, but given the cross platform portability o
 
 The engine is licensed under GPL-2.0.
 
+(See also http://www.dazzlingsolutions.com/ for further information)
